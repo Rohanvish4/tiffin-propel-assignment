@@ -1,23 +1,38 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+# Gradle, Kotlin and native build output
+.gradle/
+.kotlin/
+/build/
+.externalNativeBuild/
+.cxx/
 
+# Android Studio and local SDK configuration
 /.idea/
-/.kotlin/
+*.iml
+local.properties
+/captures/
+*.hprof
+*.log
+
+# Local credentials and signing keys
+.env
+.env.*
+!.env.example
+keystore.properties
+signing.properties
+secrets.properties
+*.jks
+*.keystore
+*.p12
+
+# Packaged builds, recordings and local submission backups
 /submission/
 *.apk
+*.aab
+*.apks
+*.idsig
 *.mp4
-*.jks
-.env
+*.bundle
+
+# OS metadata
+.DS_Store
+Thumbs.db
