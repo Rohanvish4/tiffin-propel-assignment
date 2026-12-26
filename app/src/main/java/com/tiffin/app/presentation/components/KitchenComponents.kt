@@ -14,6 +14,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -33,25 +34,37 @@ fun MealPhoto(id: String, modifier: Modifier) {
 }
 
 @Composable
-fun DietMark(vegetarian: Boolean) {
-    val color = if (vegetarian) Color(0xFF20703C) else Color(0xFFAB4025)
+fun DietMark(vegetarian: Boolean, inverted: Boolean = false) {
+    val color = if (inverted) Paper else if (vegetarian) Color(0xFF20703C) else Color(0xFFAB4025)
     Canvas(Modifier.size(14.dp).border(1.dp, color, RoundedCornerShape(3.dp))) {
         val w = size.width
         if (vegetarian) drawCircle(color, w * .27f)
-        else drawPath(Path().apply {
-            moveTo(w * .5f, w * .18f)
-            lineTo(w * .83f, w * .76f)
-            lineTo(w * .17f, w * .76f)
-            close()
-        }, color)
+        else
+            drawPath(
+                Path().apply {
+                    moveTo(w * .5f, w * .18f)
+                    lineTo(w * .83f, w * .76f)
+                    lineTo(w * .17f, w * .76f)
+                    close()
+                },
+                color,
+            )
     }
 }
 
 @Composable
 fun KitchenInfo(kitchen: Kitchen) {
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(7.dp),
+    ) {
         DietMark(kitchen.vegetarian)
-        Text(if (kitchen.vegetarian) "Veg" else "Non-veg", color = Muted, fontSize = 14.sp)
+        Text(
+            if (kitchen.vegetarian) stringResource(R.string.veg)
+            else stringResource(R.string.non_veg),
+            color = Muted,
+            fontSize = 14.sp,
+        )
         Text("·", color = Muted)
         Text(kitchen.cuisine, color = Muted, fontSize = 14.sp)
     }
@@ -60,10 +73,15 @@ fun KitchenInfo(kitchen: Kitchen) {
 @Composable
 fun Rating(kitchen: Kitchen, modifier: Modifier = Modifier) {
     Text(
-        "★  ${kitchen.rating}", color = Color.White, fontSize = 13.sp, lineHeight = 18.sp,
+        "★  ${kitchen.rating}",
+        color = Color.White,
+        fontSize = 13.sp,
+        lineHeight = 18.sp,
         fontWeight = FontWeight.Bold,
-        modifier = modifier.background(Forest, RoundedCornerShape(8.dp))
-            .padding(horizontal = 9.dp, vertical = 4.dp),
+        modifier =
+            modifier
+                .background(Forest, RoundedCornerShape(8.dp))
+                .padding(horizontal = 9.dp, vertical = 4.dp),
     )
 }
 
@@ -72,7 +90,8 @@ fun RoundAction(onClick: () -> Unit, modifier: Modifier = Modifier, close: Boole
     IconButton(onClick, modifier.size(48.dp).background(Paper, CircleShape)) {
         Icon(
             painterResource(if (close) R.drawable.close else R.drawable.back),
-            contentDescription = if (close) "Close" else "Back",
+            contentDescription =
+                if (close) stringResource(R.string.close) else stringResource(R.string.back),
         )
     }
 }
@@ -80,7 +99,8 @@ fun RoundAction(onClick: () -> Unit, modifier: Modifier = Modifier, close: Boole
 @Composable
 fun PrimaryButton(label: String, onClick: () -> Unit, enabled: Boolean = true) {
     Button(
-        onClick = onClick, enabled = enabled,
+        onClick = onClick,
+        enabled = enabled,
         modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp),
         shape = RoundedCornerShape(16.dp),
     ) {

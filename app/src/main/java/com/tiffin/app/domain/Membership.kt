@@ -4,12 +4,14 @@ import java.time.Duration
 import java.time.Instant
 
 data class Membership(val launchCount: Int, val purchasedAt: Instant?) {
-    val isMember get() = purchasedAt != null
+    val isMember
+        get() = purchasedAt != null
 }
 
 interface MembershipRepository {
     /** Replaying the same restored task must not count as another launch. */
     suspend fun beginVisit(visitId: String): Membership
+
     suspend fun startTrial(now: Instant): Membership
 }
 

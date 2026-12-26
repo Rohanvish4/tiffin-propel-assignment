@@ -15,7 +15,8 @@
       "Paneer lababdar",
       "Kadhi pakora"
     ],
-    "sides": "Jeera rice · Phulka · Kachumber"
+    "sides": "Jeera rice · Phulka · Kachumber",
+    "description": "Meera slow-cooks her dal overnight and rolls the phulkas just before lunch."
   },
   {
     "id": "kitchen_02",
@@ -33,7 +34,8 @@
       "Pineapple pulissery",
       "Sambar"
     ],
-    "sides": "Matta rice · Pappadam · Lime pickle"
+    "sides": "Matta rice · Pappadam · Lime pickle",
+    "description": "Banana leaf lunches with hand-ground coconut masala and rice from Palakkad."
   },
   {
     "id": "kitchen_03",
@@ -51,7 +53,8 @@
       "Chicken dum biryani",
       "Haleem"
     ],
-    "sides": "Bagara rice · Mint raita · Onion salad"
+    "sides": "Bagara rice · Mint raita · Onion salad",
+    "description": "Saba seals each pot with dough so the rice cooks in its own fragrant steam."
   },
   {
     "id": "kitchen_04",
@@ -69,7 +72,8 @@
       "Khaman dhokla",
       "Gujarati kadhi"
     ],
-    "sides": "Methi thepla · Chaas · Green chutney"
+    "sides": "Methi thepla · Chaas · Green chutney",
+    "description": "Soft theplas, a little jaggery in the dal and chutney made fresh every morning."
   },
   {
     "id": "kitchen_05",
@@ -87,7 +91,8 @@
       "Shorshe maach",
       "Kolkata chicken curry"
     ],
-    "sides": "Gobindobhog rice · Moong dal · Aloo bhaja"
+    "sides": "Gobindobhog rice · Moong dal · Aloo bhaja",
+    "description": "Rina cooks with freshly ground mustard and finishes each curry with a drizzle of mustard oil."
   },
   {
     "id": "kitchen_06",
@@ -105,7 +110,8 @@
       "Bharli vangi",
       "Masale bhaat"
     ],
-    "sides": "Jowar bhakri · Varan · Thecha"
+    "sides": "Jowar bhakri · Varan · Thecha",
+    "description": "Stone-ground jowar bhakris and a fiery green chilli thecha from Pune."
   },
   {
     "id": "kitchen_07",
@@ -123,7 +129,8 @@
       "Masala dosa",
       "Pesarattu"
     ],
-    "sides": "Sambar · Coconut chutney · Milagai podi"
+    "sides": "Sambar · Coconut chutney · Milagai podi",
+    "description": "Janaki ferments her batter overnight and grinds the chutney in small batches."
   },
   {
     "id": "kitchen_08",
@@ -141,7 +148,8 @@
       "Chicken tari",
       "Seekh kebab"
     ],
-    "sides": "Roomali roti · Sliced onion · Mint chutney"
+    "sides": "Roomali roti · Sliced onion · Mint chutney",
+    "description": "Lucknow-style curries with slow-browned onions and a pinch of house garam masala."
   },
   {
     "id": "kitchen_09",
@@ -159,7 +167,8 @@
       "Dal baati",
       "Govind gatta"
     ],
-    "sides": "Bajra roti · Churma · Garlic chutney"
+    "sides": "Bajra roti · Churma · Garlic chutney",
+    "description": "Smoky baati, hand-rolled bajra rotis and a generous spoonful of ghee."
   },
   {
     "id": "kitchen_10",
@@ -177,7 +186,8 @@
       "Lemon rice",
       "Andhra vegetable pulao"
     ],
-    "sides": "Cucumber pachadi · Rasam · Curd"
+    "sides": "Cucumber pachadi · Rasam · Curd",
+    "description": "Tangy rice bowls and dal with curry leaves picked from Nitya’s balcony."
   },
   {
     "id": "kitchen_11",
@@ -195,7 +205,8 @@
       "Coconut fish curry",
       "Prawn curry"
     ],
-    "sides": "Red rice · Cabbage foogath · Sol kadhi"
+    "sides": "Red rice · Cabbage foogath · Sol kadhi",
+    "description": "Coastal Goan curries with roasted coconut, kokum and a little vinegar."
   },
   {
     "id": "kitchen_12",
@@ -213,6 +224,7 @@
       "Chole bhature",
       "Lobia masala"
     ],
-    "sides": "Boondi raita · Pickled onion · Mango pickle"
+    "sides": "Boondi raita · Pickled onion · Mango pickle",
+    "description": "Stuffed breads cooked on a cast-iron tawa and served with homemade pickles."
   }
 ]

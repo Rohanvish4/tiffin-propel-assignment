@@ -11,6 +11,7 @@ data class Kitchen(
     val rating: Double,
     val menu: List<String>,
     val sides: String,
+    val description: String,
 ) {
     init {
         require(id.isNotBlank() && name.isNotBlank() && cuisine.isNotBlank())

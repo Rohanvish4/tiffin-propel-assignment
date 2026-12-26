@@ -9,9 +9,10 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
 class AssetKitchenRepository(private val assets: AssetManager) : KitchenRepository {
-    override suspend fun kitchens(): List<Kitchen> = withContext(Dispatchers.IO) {
-        decodeKitchens(assets.open("kitchens.json").bufferedReader().use { it.readText() })
-    }
+    override suspend fun kitchens(): List<Kitchen> =
+        withContext(Dispatchers.IO) {
+            decodeKitchens(assets.open("kitchens.json").bufferedReader().use { it.readText() })
+        }
 }
 
 internal fun decodeKitchens(json: String): List<Kitchen> {
@@ -30,6 +31,7 @@ private data class KitchenRecord(
     val rating: Double,
     val menu: List<String>,
     val sides: String,
+    val description: String,
 ) {
-    fun toDomain() = Kitchen(id, name, cuisine, price, vegetarian, rating, menu, sides)
+    fun toDomain() = Kitchen(id, name, cuisine, price, vegetarian, rating, menu, sides, description)
 }
