@@ -1,0 +1,218 @@
+[
+  {
+    "id": "kitchen_01",
+    "name": "Meera’s Rasoi",
+    "cuisine": "Punjabi",
+    "price": 105,
+    "vegetarian": true,
+    "rating": 4.9,
+    "menu": [
+      "Rajma chawal",
+      "Aloo gobi",
+      "Matar paneer",
+      "Dal makhani",
+      "Chole masala",
+      "Paneer lababdar",
+      "Kadhi pakora"
+    ],
+    "sides": "Jeera rice · Phulka · Kachumber"
+  },
+  {
+    "id": "kitchen_02",
+    "name": "The Curry Leaf",
+    "cuisine": "Kerala",
+    "price": 110,
+    "vegetarian": true,
+    "rating": 4.8,
+    "menu": [
+      "Avial",
+      "Pumpkin erissery",
+      "Kadala curry",
+      "Cabbage thoran",
+      "Vegetable stew",
+      "Pineapple pulissery",
+      "Sambar"
+    ],
+    "sides": "Matta rice · Pappadam · Lime pickle"
+  },
+  {
+    "id": "kitchen_03",
+    "name": "Saba’s Handi",
+    "cuisine": "Hyderabadi",
+    "price": 145,
+    "vegetarian": false,
+    "rating": 4.9,
+    "menu": [
+      "Chicken korma",
+      "Bagara chicken",
+      "Egg masala",
+      "Mutton keema",
+      "Chicken salan",
+      "Chicken dum biryani",
+      "Haleem"
+    ],
+    "sides": "Bagara rice · Mint raita · Onion salad"
+  },
+  {
+    "id": "kitchen_04",
+    "name": "Hetal’s Kitchen",
+    "cuisine": "Gujarati",
+    "price": 95,
+    "vegetarian": true,
+    "rating": 4.7,
+    "menu": [
+      "Sev tameta",
+      "Ringan bateta",
+      "Dal dhokli",
+      "Bhindi sambhariya",
+      "Undhiyu",
+      "Khaman dhokla",
+      "Gujarati kadhi"
+    ],
+    "sides": "Methi thepla · Chaas · Green chutney"
+  },
+  {
+    "id": "kitchen_05",
+    "name": "Bari by Rina",
+    "cuisine": "Bengali",
+    "price": 135,
+    "vegetarian": false,
+    "rating": 4.8,
+    "menu": [
+      "Doi maach",
+      "Kosha mangsho",
+      "Egg kosha",
+      "Rui kalia",
+      "Chingri malai curry",
+      "Shorshe maach",
+      "Kolkata chicken curry"
+    ],
+    "sides": "Gobindobhog rice · Moong dal · Aloo bhaja"
+  },
+  {
+    "id": "kitchen_06",
+    "name": "Aai’s Dabba",
+    "cuisine": "Maharashtrian",
+    "price": 100,
+    "vegetarian": true,
+    "rating": 4.6,
+    "menu": [
+      "Matki usal",
+      "Batata bhaji",
+      "Zunka",
+      "Vangi masala",
+      "Pithla",
+      "Bharli vangi",
+      "Masale bhaat"
+    ],
+    "sides": "Jowar bhakri · Varan · Thecha"
+  },
+  {
+    "id": "kitchen_07",
+    "name": "Janaki Tiffins",
+    "cuisine": "Tamil",
+    "price": 90,
+    "vegetarian": true,
+    "rating": 4.8,
+    "menu": [
+      "Podi idli",
+      "Uttapam",
+      "Ven pongal",
+      "Set dosa",
+      "Rava idli",
+      "Masala dosa",
+      "Pesarattu"
+    ],
+    "sides": "Sambar · Coconut chutney · Milagai podi"
+  },
+  {
+    "id": "kitchen_08",
+    "name": "Noor’s Table",
+    "cuisine": "Awadhi",
+    "price": 150,
+    "vegetarian": false,
+    "rating": 4.7,
+    "menu": [
+      "Murgh korma",
+      "Mutton stew",
+      "Egg bhurji",
+      "Chicken rezala",
+      "Keema matar",
+      "Chicken tari",
+      "Seekh kebab"
+    ],
+    "sides": "Roomali roti · Sliced onion · Mint chutney"
+  },
+  {
+    "id": "kitchen_09",
+    "name": "Marwar Kitchen",
+    "cuisine": "Rajasthani",
+    "price": 115,
+    "vegetarian": true,
+    "rating": 4.7,
+    "menu": [
+      "Ker sangri",
+      "Gatte ki sabzi",
+      "Panchmel dal",
+      "Papad ki sabzi",
+      "Aloo pyaaz",
+      "Dal baati",
+      "Govind gatta"
+    ],
+    "sides": "Bajra roti · Churma · Garlic chutney"
+  },
+  {
+    "id": "kitchen_10",
+    "name": "Nitya’s Meals",
+    "cuisine": "Andhra",
+    "price": 85,
+    "vegetarian": true,
+    "rating": 4.6,
+    "menu": [
+      "Gongura pappu",
+      "Bendakaya fry",
+      "Tomato pappu",
+      "Gutti vankaya",
+      "Pulihora",
+      "Lemon rice",
+      "Andhra vegetable pulao"
+    ],
+    "sides": "Cucumber pachadi · Rasam · Curd"
+  },
+  {
+    "id": "kitchen_11",
+    "name": "Casa D’Souza",
+    "cuisine": "Goan",
+    "price": 155,
+    "vegetarian": false,
+    "rating": 4.9,
+    "menu": [
+      "Prawn balchão",
+      "Chicken cafreal",
+      "Fish recheado",
+      "Egg curry",
+      "Chicken xacuti",
+      "Coconut fish curry",
+      "Prawn curry"
+    ],
+    "sides": "Red rice · Cabbage foogath · Sol kadhi"
+  },
+  {
+    "id": "kitchen_12",
+    "name": "Bebe’s Chulha",
+    "cuisine": "Punjabi",
+    "price": 99,
+    "vegetarian": true,
+    "rating": 4.8,
+    "menu": [
+      "Aloo paratha",
+      "Sarson ka saag",
+      "Kala chana",
+      "Paneer bhurji",
+      "Amritsari kulcha",
+      "Chole bhature",
+      "Lobia masala"
+    ],
+    "sides": "Boondi raita · Pickled onion · Mango pickle"
+  }
+]

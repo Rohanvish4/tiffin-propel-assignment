@@ -1,0 +1,7 @@
+# Kitchen photos
+
+Created with the built-in OpenAI image generation tool. The contact sheet was exported to twelve bundled WebP assets in row order. These illustrate the cuisine, and do not change with the weekday.
+
+## Prompt
+
+Create a single high resolution food photography atlas for a mobile app, 3 columns × 4 rows of perfectly aligned separate photos. Square total image, 2048x2048. The 12 equal sized slightly landscape rectangular frames touch, no margins or gutters. No text or graphics. Each frame shows a close-up editorial cookbook photograph of a different home cooked Indian meal, very appetizing, natural window light, warmly saturated and beautiful, tactile, individual grains of rice and small imperfections. Vary backgrounds and angles, art directed casually on rustic tables with linen. Fill each frame with food. Real Indian kitchen serving sizes and utensils. Top row from left: Punjabi paneer masala thali with dal and roti on a steel plate, Kerala banana leaf rice lunch with vegetables, chicken dum biryani in brass handi with fried onions. Second row: Gujarati dhokla with green chutney and thepla, Bengali mustard fish curry with rice, Maharashtrian bhakri with bharli vangi and dal. Third row: masala dosa sambar coconut chutney, red chicken curry with flatbread, dal baati churma. Fourth row: yellow lemon rice with curry leaves and peanuts, Goan fish curry, chole with fluffy bhature. Absolutely no faces or hands, no text labels, no borders. All 12 complete photos in a regular strict 3 wide x 4 tall grid.
